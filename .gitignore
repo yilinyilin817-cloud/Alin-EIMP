@@ -1,0 +1,70 @@
+# ============================================================
+# EIMP 项目 Git 忽略规则
+# ============================================================
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+.Python
+*.pyc
+.venv/
+venv/
+env/
+.env
+
+# ---- Node.js / Web ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.web/
+*.tsbuildinfo
+
+# ---- Android / Kotlin ----
+.gradle/
+*.apk
+*.aab
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+local.properties
+*.keystore
+*.jks
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- IDE / 编辑器 ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Docker ----
+docker-compose.override.yml
+
+# ---- 上传文件 ----
+uploads/*
+!uploads/.gitkeep
+
+# ---- 日志 ----
+*.log
+logs/
+
+# ---- 系统 ----
+.Trash-*
+.nfs*
